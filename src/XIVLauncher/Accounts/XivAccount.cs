@@ -3,6 +3,7 @@ using Newtonsoft.Json;
 using System.ComponentModel;
 using System.Net;
 
+// TODO: Refactor to adapt for TW version
 namespace XIVLauncher.Accounts
 {
     public class XivAccount
